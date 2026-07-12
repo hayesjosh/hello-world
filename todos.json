@@ -35,6 +35,30 @@
       "title": "Get bedroom blind situation",
       "status": "pending",
       "created_at": "2026-07-12"
+    },
+    {
+      "id": 7,
+      "title": "Find new knobs for windows that force less depth on blinds and shades",
+      "status": "pending",
+      "created_at": "2026-07-12"
+    },
+    {
+      "id": 8,
+      "title": "Order protective dowel rod for bathroom window in back house",
+      "status": "pending",
+      "created_at": "2026-07-12"
+    },
+    {
+      "id": 9,
+      "title": "Get dowel rods for living room windows",
+      "status": "pending",
+      "created_at": "2026-07-12"
+    },
+    {
+      "id": 10,
+      "title": "Set up security cameras",
+      "status": "pending",
+      "created_at": "2026-07-12"
     }
   ]
 }
